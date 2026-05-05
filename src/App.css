@@ -1,0 +1,22 @@
+.app {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.user-card {
+  padding: 20px;
+  background: grey;
+  border-radius: 10px;
+  box-shadow: grey;
+}
+.user-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10%;
+}
